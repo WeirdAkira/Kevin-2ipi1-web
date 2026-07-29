@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+   <meta charset="UTF-8">
+   <title>Menu</title>
+   <link rel="stylesheet" href="styles.css"
+</head>
+<body>
+    <header>
+<nav>
+     <div id="home"><a href="#home"><a href="index.html">Home</a></div>
+     <div id="Contato"><a href="#Contato"><a href="page1.html">Contato</a></div>
+</nav>
+<h1>Home</h1>
+    </header>
+    <p> Instituto Chronos de Salvaguarda Temporal (ICST) é uma organização supragovernamental ultra-secreta fundada clandestinamente em 1947, logo após os primeiros experimentos bem-sucedidos de física quântica aplicada ao espaço-tempo.Diferente de agências de inteligência comuns, o ICST não opera no espaço geográfico, mas sim através das linhas temporais. A instituição tem como missão principal monitorar, conter e corrigir anomalias cronológicas que possam causar o colapso da realidade como a conhecemos.</p>
+  <img src=""
+</body>
+</html> 
+
+
+{margin:0;
+padding:0;
+box-sizing:border-box;
+}
+body{font-family: arial
+}
+header{background-color:black;
+color:white;
+padding:2px;
+position:fixed;
+width:100%
+}
+nav{display:flex;
+justify-content:center;
+gap:20px;
+}
+nav a{color:white;
+padding:10px;
+}
+nav a:hover{
+background-color:black; border-radius:5px;
+}
+img{width:100px;
+height:100px;
+}
+p{justify-content: left;padding:70px}
+
+
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+   <meta charset="UTF-8">
+   <title>Menu</title>
+   <link rel="stylesheet" href="styles.css"
+</head>
+<body>
+    <header>
+<nav>
+     <div id="home"><a href="#home"><a href="index.html">Home</a></div>
+     <div id="Contato"><a href="#Contato"><a href="page1.html">Contato</a></div>
+</nav>
+<h1>contato</h1>
+    </header>
+  
+</body>
+</html> 
